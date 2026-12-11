@@ -308,7 +308,7 @@ XGBoost는 나이브 예측 대비 RMSE를 약 19% 개선했으며, 2022~2025년
 
 아래 이미지들은 GitHub 저장소에 업로드한 뒤 실제 파일 경로에 맞게 연결하면 됩니다.
 
-- SHAP 변수 중요도 비교: figures/fig08_shap_dependence.png
+- ![SHAP 변수 중요도 비교](figures/fig08_shap_dependence.png)
 - 2026년 지역별 예측: `figures/그림12_지역별예측.png`
 - Power BI 대시보드: `figures/pbi/` 폴더의 캡처 이미지
 
