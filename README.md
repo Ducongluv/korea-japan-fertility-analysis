@@ -433,7 +433,6 @@ pip install pandas numpy matplotlib scikit-learn xgboost shap statsmodels
 | 권준 | 시계열 예측 · 시각화 · 보고
 국가 시계열 예측(ETS·ARIMA), Power BI 대시보드, 결과 보고서, 발표 자료 |
 
-※ 세부 역할 분담은 실제 담당 업무에 맞게 추가할 수 있습니다.
 
 ---
 
